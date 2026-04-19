@@ -1,0 +1,6 @@
+pandas>=1.5
+numpy>=1.21
+torch>=1.13,<2.1
+pytorch-lightning>=1.7,<2.0
+pytorch-forecasting==0.10.3
+scikit-learn>=1.0
